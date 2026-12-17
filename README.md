@@ -81,3 +81,12 @@ On a slow network the cluster cannot download images, so load them from the host
 - Services
 - ConfigMaps and Secrets
 EOF
+- Created namespace: devs
+- Deployed ngix with 4 replicas using app-deployment.yml
+-Tested self-healing by deleting a pod
+cat >> README.md << 'EOF'
+- Created namespace: devs
+- Deployed ngix with 4 replicas using app-deployment.yml
+-Tested self-healing by deleting a pod
+kubectl apply -f app-deployment.yml
+kebectl get pods -n devs

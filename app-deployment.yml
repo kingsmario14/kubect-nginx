@@ -1,0 +1,20 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata: 
+  name: app-deployment
+  namespace: devs
+spec:
+  replicas: 4
+  selector:
+    matchLabels:
+      project: app-project
+  template:
+    metadata:
+      labels:
+        project: app-project
+    spec:
+      containers:
+        - name: app-project-container
+          image: nginx:latest
+          ports:
+            - containerPort: 80
