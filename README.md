@@ -1,0 +1,2 @@
+# kubect-nginx
+kubectl
